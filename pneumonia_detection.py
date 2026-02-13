@@ -21,8 +21,8 @@ from torch.utils.data import DataLoader
 # -----------------------------
 # Kaggle Authentication
 # -----------------------------
-KAGGLE_USERNAME = 'KAGGLE_USERNAME' # Personal token, please do not use
-KAGGLE_KEY = 'KAGGLE_KEY' # Personal token, please do not use
+KAGGLE_USERNAME = 'KAGGLE_USERNAME' 
+KAGGLE_KEY = 'KAGGLE_KEY'
 
 os.environ["KAGGLE_USERNAME"] = KAGGLE_USERNAME
 os.environ["KAGGLE_KEY"] = KAGGLE_KEY
