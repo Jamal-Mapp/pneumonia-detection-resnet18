@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Pneumonia Detection from Chest X-Ray Images Using ResNet-18"
+type: software
+authors:
+  - family-names: Mapp
+    given-names: Jamal
+license: MIT
+repository-code: "https://github.com/Jamal-Mapp/pneumonia-detection-resnet18"
+abstract: "Project repository comparing ResNet-18 trained from scratch with transfer learning for chest X-ray pneumonia classification."
