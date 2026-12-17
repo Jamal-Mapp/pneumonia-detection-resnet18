@@ -27,7 +27,7 @@ Train two models:
 - Compute per-class accuracy (Normal vs Pneumonia)
 - Compare convergence behavior between scratch and pretrained models
 
-## Dataset 
+## Dataset
 
 The dataset used is from Kaggle: Paul Mooney / Chest X-Ray Pneumonia
 
@@ -106,4 +106,3 @@ Comparative analysis demonstrating the impact of transfer learning on convergenc
 
 ![Loss curves, trained from scratch](figures/scratch_loss.png)
 ![Loss curves, transfer learning](figures/pretrained_loss.png)
-
